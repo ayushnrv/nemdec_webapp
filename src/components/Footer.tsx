@@ -1,0 +1,143 @@
+import { Bounce, toast } from "react-toastify";
+
+const Footer = () => {
+  const showCareerAlert = () => {
+    toast.error("We are not currently hiring.", {
+      position: "bottom-right",
+      autoClose: 5000,
+      hideProgressBar: false,
+      closeOnClick: false,
+      pauseOnHover: true,
+      draggable: true,
+      progress: undefined,
+      theme: "light",
+      transition: Bounce,
+    });
+  };
+
+  return (
+    <>
+      <footer className="footer pt-5 pb-5" style={{cursor:'pointer'}}>
+        <div className="container">
+          <div className="row mb-5 pb-4 align-items-center">
+            <div className="col-md-8">
+              <h2 className="fs-5 mb-1">Let’s Work Together</h2>
+              <p className="mb-0 text-muted">
+                Interested in collaborating or learning more about our services?
+                Our team is ready to support your next initiative.
+              </p>
+            </div>
+
+            <div className="col-md-4 text-md-end mt-3 mt-md-0">
+              <a
+                href="mailto:nemdec.nepal@gmail.com"
+                className="fw-medium text-decoration-underline text-primary"
+              >
+                Email Us
+              </a>
+            </div>
+          </div>
+
+          <div className="row justify-content-between mb-5 g-xl-5">
+            <div className="col-md-4 mb-5 mb-lg-0">
+              <h3 className="mb-3" style={{ textDecoration: "underline" }}>
+                About
+              </h3>
+              <p className="mb-4">
+                Nepal Engineering, Management and Development Consultancy
+                (NEMDEC) is a research-based consulting firm established in
+                2009. We provide technical assistance in governance, public
+                policy, agribusiness, planning, monitoring, evaluation, and
+                institutional development with a focus on sustainable social,
+                economic, and environmental growth.
+              </p>
+            </div>
+            <div className="col-md-7">
+              <div className="row g-2">
+                <div className="col-md-6 col-lg-4 mb-4 mb-lg-0">
+                  <h3 className="mb-3">Company</h3>
+                  <ul className="list-unstyled">
+                    <li>
+                      <a href="#" style={{ color: "#535353" }}>
+                        Our Team & Leadership
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#" style={{ color: "#535353" }}>
+                        Gallery
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        onClick={() => showCareerAlert()}
+                        style={{ color: "#535353" }}
+                      >
+                        Careers{" "}
+                        <span className="badge ms-1">We're not hiring</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <div className="col-md-6 col-lg-4 mb-4 mb-lg-0">
+                  <h3 className="mb-3">Work</h3>
+                  <ul className="list-unstyled">
+                    <li>
+                      <a href="#" style={{ color: "#535353" }}>
+                        Projects
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#" style={{ color: "#535353" }}>
+                        Services
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <div className="col-md-6 col-lg-4 mb-4 mb-lg-0 quick-contact">
+                  <h3 className="mb-3">Contact</h3>
+                  <p className="d-flex mb-3">
+                    <i className="bi bi-geo-alt-fill me-3"></i>
+                    <span>Mahalaxmi, Imadol</span>
+                  </p>
+                  <a
+                    className="d-flex mb-3"
+                    href="mailto:nemdec.nepal@gmail.com"
+                    style={{ color: "#535353" }}
+                  >
+                    <i className="bi bi-envelope-fill me-3"></i>
+                    <span>nemdec.nepal@gmail.com</span>
+                  </a>
+                  <a
+                    className="d-flex mb-3"
+                    href="tel:+9779841918607"
+                    style={{ color: "#535353" }}
+                  >
+                    <i className="bi bi-telephone-fill me-3"></i>
+                    <span>+977 9841-91-8607</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="row credits pt-3">
+            <div className="col-xl-8 text-center text-xl-start mb-3 mb-xl-0">
+              &copy;
+              {new Date().getFullYear()} NEMDEC. All rights reserved.
+            </div>
+            <div className="col-xl-4 justify-content-start justify-content-xl-end quick-links d-flex flex-column flex-xl-row text-center text-xl-start gap-1">
+              Designed, Developed & Crafted by{" "}
+              <a
+                href="https://www.linkedin.com/in/ayunirx/"
+                style={{ color: "green", textDecoration: "underline" }}
+              >
+                Ayush Niraula
+              </a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </>
+  );
+};
+
+export default Footer;
