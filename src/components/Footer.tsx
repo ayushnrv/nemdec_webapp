@@ -17,7 +17,7 @@ const Footer = () => {
 
   return (
     <>
-      <footer className="footer pt-5 pb-5" style={{cursor:'pointer'}}>
+      <footer className="footer pt-5 pb-5" style={{ cursor: "pointer" }}>
         <div className="container">
           <div className="row mb-5 pb-4 align-items-center">
             <div className="col-md-8">
@@ -119,21 +119,29 @@ const Footer = () => {
               </div>
             </div>
           </div>
-          <div className="row credits pt-3">
-            <div className="col-xl-8 text-center text-xl-start mb-3 mb-xl-0">
-              &copy;
-              {new Date().getFullYear()} NEMDEC. All rights reserved.
-            </div>
-            <div className="col-xl-4 justify-content-start justify-content-xl-end quick-links d-flex flex-column flex-xl-row text-center text-xl-start gap-1">
-              Designed, Developed & Crafted by{" "}
-              <a
-                href="https://www.linkedin.com/in/ayunirx/"
-                style={{ color: "green", textDecoration: "underline" }}
-              >
-                Ayush Niraula
-              </a>
-            </div>
-          </div>
+        <div className="row credits pt-3 border-top">
+  <div className="col-12 col-xl-6 text-center text-xl-start mb-2 mb-xl-0">
+    <p className="mb-0 small text-muted">
+      © {new Date().getFullYear()} <strong>NEMDEC</strong>. All rights reserved.
+    </p>
+  </div>
+
+  <div className="col-12 col-xl-6 d-flex justify-content-center justify-content-xl-end">
+    <p className="mb-0 small text-muted">
+      Designed & Developed by{" "}
+      <a
+        href="https://www.linkedin.com/in/ayunirx/"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="fw-semibold text-decoration-underline"
+        style={{ color: "#198754" }} // bootstrap success green
+      >
+        Ayush Niraula
+      </a>
+    </p>
+  </div>
+</div>
+
         </div>
       </footer>
     </>
