@@ -93,7 +93,7 @@ const About = () => {
               <div className="img-wrap position-relative">
                 <img
                   className="img-fluid rounded-4"
-                  src="https://themewagon.github.io/Nova-Bootstrap/assets/images/about_2-min.jpg"
+                  src="https://thehimalayantimes.com/uploads/imported_images/wp-content/uploads/2016/10/Nepal_time-1.jpg"
                   alt="FreeBootstrap.net image placeholder"
                   data-aos="fade-up"
                   data-aos-delay="0"

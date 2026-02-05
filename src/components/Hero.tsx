@@ -1,3 +1,5 @@
+import { Link } from "react-router";
+
 const Hero = () => {
   return (
     <>
@@ -34,10 +36,10 @@ const Hero = () => {
                     data-aos="fade-up"
                     data-aos-delay="300"
                   >
-                    <a className="btn" href="#">
+                    <Link className="btn" to="#">
                       Partner with us
-                    </a>
-                    <a className="btn btn-white-outline" href="#">
+                    </Link>
+                    <Link className="btn btn-white-outline" to="/about">
                       Learn More About NEMDEC 
                       <svg
                         className="lucide lucide-arrow-up-right"
@@ -54,7 +56,7 @@ const Hero = () => {
                         <path d="M7 7h10v10"></path>
                         <path d="M7 17 17 7"></path>
                       </svg>
-                    </a>
+                    </Link>
                   </div>
                   <div
                     className="logos mb-4"

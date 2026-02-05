@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import { Bounce, toast } from "react-toastify";
 
 const Footer = () => {
@@ -58,14 +59,24 @@ const Footer = () => {
                   <h3 className="mb-3">Company</h3>
                   <ul className="list-unstyled">
                     <li>
-                      <a href="#" style={{ color: "#535353" }}>
-                        Our Team & Leadership
-                      </a>
+                      <Link to="/about" style={{ color: "#535353" }}>
+                        About
+                      </Link>
                     </li>
                     <li>
-                      <a href="#" style={{ color: "#535353" }}>
+                      <Link to="/team" style={{ color: "#535353" }}>
+                        Team
+                      </Link>
+                    </li>
+                    <li>
+                      <Link to="/gallery" style={{ color: "#535353" }}>
                         Gallery
-                      </a>
+                      </Link>
+                    </li>
+                    <li>
+                      <Link to="/testimonial" style={{ color: "#535353" }}>
+                        Testimonial
+                      </Link>
                     </li>
                     <li>
                       <a
@@ -81,15 +92,25 @@ const Footer = () => {
                 <div className="col-md-6 col-lg-4 mb-4 mb-lg-0">
                   <h3 className="mb-3">Work</h3>
                   <ul className="list-unstyled">
-                    <li>
-                      <a href="#" style={{ color: "#535353" }}>
+                     <li>
+                      <Link to="/project" style={{ color: "#535353" }}>
                         Projects
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a href="#" style={{ color: "#535353" }}>
+                      <Link to="/service" style={{ color: "#535353" }}>
                         Services
-                      </a>
+                      </Link>
+                    </li>
+                     <li>
+                      <Link to="/profile" style={{ color: "#535353" }}>
+                        Profile
+                      </Link>
+                    </li>
+                     <li>
+                      <Link to="/faq" style={{ color: "#535353" }}>
+                        FAQ
+                      </Link>
                     </li>
                   </ul>
                 </div>

@@ -1,4 +1,7 @@
-const Pricing = () => {
+import { Link } from "react-router";
+
+const Expertise = () => {
+  
   return (
     <>
       <section className="section pricing__v2" id="expertise">
@@ -67,9 +70,9 @@ const Pricing = () => {
                 </ul>
 
                 <div className="mt-4">
-                  <a href="#contact" className="btn">
+                  <Link to='/contact' className="btn">
                     Discuss a Project
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -141,4 +144,4 @@ const Pricing = () => {
   );
 };
 
-export default Pricing;
+export default Expertise;
